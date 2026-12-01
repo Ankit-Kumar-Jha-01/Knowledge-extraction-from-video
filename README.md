@@ -185,7 +185,7 @@ Video-Knowledge-Extraction/
 
 ```bash
 # 1. Clone the repository
-git clone <your-repo-url>
+git clone https://github.com/Ankit-Kumar-Jha-01/Knowledge-extraction-from-video
 cd Video-Knowledge-Extraction
 
 # 2. Create and activate a virtual environment
